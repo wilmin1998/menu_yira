@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yira Food & Grill</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #0d0d0d, #1f1f1f, #0d0d0d);
+        color: #fff;
+    }
+
+    header {
+        padding: 40px 20px;
+        text-align: center;
+        font-size: 42px;
+        font-weight: 700;
+        background: rgba(255, 106, 0, 0.95);
+        color: white;
+        box-shadow: 0 4px 25px rgba(0,0,0,0.6);
+        letter-spacing: 2px;
+        backdrop-filter: blur(6px);
+        border-bottom: 2px solid #ffb37a;
+    }
+
+    .sub {
+        font-size: 18px;
+        margin-top: 6px;
+        font-weight: 400;
+    }
+
+    .container {
+        width: 92%;
+        max-width: 900px;
+        margin: auto;
+        padding: 30px 0;
+    }
+
+    h2 {
+        color: #ff6a00;
+        font-size: 30px;
+        font-weight: 700;
+        margin-top: 50px;
+        border-left: 6px solid #ff6a00;
+        padding-left: 12px;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.07);
+        padding: 20px;
+        margin: 12px 0;
+        border-radius: 18px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        backdrop-filter: blur(8px);
+        transition: 0.3s ease;
+        border: 1px solid rgba(255,255,255,0.15);
+    }
+
+    .card:hover {
+        transform: scale(1.03);
+        box-shadow: 0 10px 25px rgba(255,106,0,0.4);
+    }
+
+    .card span {
+        font-size: 20px;
+        font-weight: 400;
+    }
+
+    .precio {
+        color: #ff6a00;
+        font-weight: 700;
+        font-size: 22px;
+    }
+
+    .whatsapp {
+        display: block;
+        width: 85%;
+        max-width: 350px;
+        margin: 45px auto;
+        padding: 16px;
+        background: #25D366;
+        color: white;
+        text-align: center;
+        font-size: 22px;
+        border-radius: 40px;
+        text-decoration: none;
+        font-weight: 700;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+        transition: 0.2s;
+    }
+
+    .whatsapp:hover {
+        transform: scale(1.05);
+        background: #1ebe59;
+    }
+
+    .footer {
+        background: rgba(255,106,0,0.95);
+        padding: 40px 20px;
+        margin-top: 60px;
+        text-align: center;
+        font-size: 22px;
+        font-weight: 600;
+        box-shadow: 0 -4px 20px rgba(0,0,0,0.6);
+    }
+
+    .footer b {
+        font-size: 30px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    YIRA FOOD & GRILL
+    <div class="sub">Delivery gratis en paya</div>
+</header>
+
+<div class="container">
+
+    <h2>Menú</h2>
+
+    <div class="card"><span>Alitas a la BBQ</span><span class="precio">$350</span></div>
+    <div class="card"><span>Alitas normal</span><span class="precio">$300</span></div>
+    <div class="card"><span>Yaroa de pollo pequeña</span><span class="precio">$200</span></div>
+    <div class="card"><span>Yaroa mixta grande</span><span class="precio">$350</span></div>
+    <div class="card"><span>Yaroa mixta pequeña</span><span class="precio">$250</span></div>
+    <div class="card"><span>Yaroa de res pq con papa</span><span class="precio">$250</span></div>
+    <div class="card"><span>Yaroa de res gd con papa</span><span class="precio">$400</span></div>
+    <div class="card"><span>Yaroa de res pq con platano maduro</span><span class="precio">$300</span></div>
+    <div class="card"><span>Yaroa de res gd con platano maduro</span><span class="precio">$450</span></div>
+    <div class="card"><span>Yaroa de pollo con plátano maduro gd</span><span class="precio">$350</span></div>
+    <div class="card"><span>Yaroa de pollo con plátano maduro pq</span><span class="precio">$250</span></div>
+    <div class="card"><span>Costillas a la BBQ</span><span class="precio">$550</span></div>
+    <div class="card"><span>Costillas normal</span><span class="precio">$500</span></div>
+    <div class="card"><span>Salchipapas</span><span class="precio">$250</span></div>
+    <div class="card"><span>Burrito de pollo</span><span class="precio">$250</span></div>
+    <div class="card"><span>Burrito de res</span><span class="precio">$300</span></div>
+    <div class="card"><span>Burrito especial</span><span class="precio">$350</span></div>
+    <div class="card"><span>Club sandwich de pollo</span><span class="precio">$350</span></div>
+    <div class="card"><span>Mofongo pechuga a la crema</span><span class="precio">$450</span></div>
+    <div class="card"><span>Mofongo de camarones</span><span class="precio">$600</span></div>
+    <div class="card"><span>Mofongo tradicional</span><span class="precio">$400</span></div>
+    <div class="card"><span>Mofongo de la casa</span><span class="precio">$600</span></div>
+    <div class="card"><span>Hotdog</span><span class="precio">$150</span></div>
+    <div class="card"><span>Hamburguesa clásica</span><span class="precio">$250</span></div>
+    <div class="card"><span>Hamburguesa doble carne</span><span class="precio">$350</span></div>
+    <div class="card"><span>Hamburguesa gordita de la casa</span><span class="precio">$500</span></div>
+
+    <h2>Bebidas</h2>
+    <div class="card"><span>Coca-Cola</span><span class="precio">$35</span></div>
+    <div class="card"><span>Kola Real</span><span class="precio">$25</span></div>
+    <div class="card"><span>Jugos naturales</span><span class="precio">$75</span></div>
+    <div class="card"><span>Batida de fresa</span><span class="precio">$200</span></div>
+    <div class="card"><span>Batida de pitahaya</span><span class="precio">$200</span></div>
+    <div class="card"><span>Batida de lechosa</span><span class="precio">$150</span></div>
+    <div class="card"><span>Agua</span><span class="precio">$25</span></div>
+
+    <h2>Guarniciones</h2>
+    <div class="card"><span>Papas</span></div>
+    <div class="card"><span>Tostones</span></div>
+
+    <a class="whatsapp" href="https://wa.me/18493871037" target="_blank">Hacer pedido por WhatsApp</a>
+
+</div>
+
+<div class="footer">
+    Disfruta de higiene y calidad<br>
+    <b>849-387-1037</b><br>
+    WhatsApp Disponible
+</div>
+
+</body>
+</html>
